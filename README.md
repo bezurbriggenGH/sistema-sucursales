@@ -4,6 +4,12 @@ Sistema web para consultar las sucursales, los clientes, las ventas y las factur
 El frontend está hecho en **Angular** y consulta una base de datos **MySQL** a través de servicios en **PHP**.
 Tiene login con tres niveles de usuario, y cada uno ve distintas opciones del menú.
 
+<p align="center"><img src="docs/capturas/graficos.png" alt="Gráficos de ventas por sucursal hechos en SVG sin librerías" width="100%"></p>
+
+| Facturas (administrador) | Ventas por mes y sucursal |
+|---|---|
+| <img src="docs/capturas/facturas.png" alt="Listado de facturas con filtros y resumen por estado"> | <img src="docs/capturas/ventas.png" alt="Tabla de ventas mensuales por sucursal"> |
+
 ## Funcionalidades
 
 - **Login** contra la tabla `usuarios`: verifica usuario y contraseña (encriptada) y asigna una categoría.
